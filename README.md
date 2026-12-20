@@ -4,27 +4,29 @@
 
 ---
 
-## 最新版 APK 下載（`v3.3.0` / `versionCode 6`）
+> 所有安裝檔已集中託管於 [GitHub Releases](https://github.com/Tearsgirl7812/uncyclopediatw-mobileapp/releases)（`v3.3.0` 為 Latest）。
+
+## 最新版 APK 下載（[`v3.3.0`](https://github.com/Tearsgirl7812/uncyclopediatw-mobileapp/releases/tag/v3.3.0) / `versionCode 6`）
 
 | 檔案 | 適用裝置 | 檔案大小 | SHA-256 校驗碼 |
 | :--- | :--- | :--- | :--- |
-| [Uncyclopedia-v3.3.0-arm64-v8a.apk](./Uncyclopedia-v3.3.0-arm64-v8a.apk) | **推薦**：主流 64 位元 Android 手機 | `22.1 MB` (`23,194,337` bytes) | `12b36b5cf44bf2e0af98b7548dcb906f5b10a03be1f73ad9a25223fed15b5abe` |
-| [Uncyclopedia-v3.3.0-armeabi-v7a.apk](./Uncyclopedia-v3.3.0-armeabi-v7a.apk) | 舊款 32 位元 ARM Android 手機 | `20.0 MB` (`20,940,067` bytes) | `37edbadafb846d6bcaceffbe93aa3a312922a8d5071f7e4eca86c3d8725f1070` |
-| [Uncyclopedia-v3.3.0-x86_64.apk](./Uncyclopedia-v3.3.0-x86_64.apk) | Android 模擬器／`x86_64` 架構裝置 | `23.3 MB` (`24,476,530` bytes) | `2512cc62183a09118e3dc3f304fda0bec7d5e7d133f93252a386ca4c6459ef59` |
-| [Uncyclopedia-v3.3.0-universal.apk](./Uncyclopedia-v3.3.0-universal.apk) | 全架構通用包（不確定裝置架構時選用） | `59.6 MB` (`62,537,328` bytes) | `d62b28e2cb52071b57d7520ef71867c2dc7a1b1922c1446ae7ebf877cc4ab7d8` |
+| [Uncyclopedia-v3.3.0-arm64-v8a.apk](https://github.com/Tearsgirl7812/uncyclopediatw-mobileapp/releases/download/v3.3.0/Uncyclopedia-v3.3.0-arm64-v8a.apk) | **推薦**：主流 64 位元 Android 手機 | `22.1 MB` (`23,194,337` bytes) | `12b36b5cf44bf2e0af98b7548dcb906f5b10a03be1f73ad9a25223fed15b5abe` |
+| [Uncyclopedia-v3.3.0-armeabi-v7a.apk](https://github.com/Tearsgirl7812/uncyclopediatw-mobileapp/releases/download/v3.3.0/Uncyclopedia-v3.3.0-armeabi-v7a.apk) | 舊款 32 位元 ARM Android 手機 | `20.0 MB` (`20,940,067` bytes) | `37edbadafb846d6bcaceffbe93aa3a312922a8d5071f7e4eca86c3d8725f1070` |
+| [Uncyclopedia-v3.3.0-x86_64.apk](https://github.com/Tearsgirl7812/uncyclopediatw-mobileapp/releases/download/v3.3.0/Uncyclopedia-v3.3.0-x86_64.apk) | Android 模擬器／`x86_64` 架構裝置 | `23.3 MB` (`24,476,530` bytes) | `2512cc62183a09118e3dc3f304fda0bec7d5e7d133f93252a386ca4c6459ef59` |
+| [Uncyclopedia-v3.3.0-universal.apk](https://github.com/Tearsgirl7812/uncyclopediatw-mobileapp/releases/download/v3.3.0/Uncyclopedia-v3.3.0-universal.apk) | 全架構通用包（不確定裝置架構時選用） | `59.6 MB` (`62,537,328` bytes) | `d62b28e2cb52071b57d7520ef71867c2dc7a1b1922c1446ae7ebf877cc4ab7d8` |
 
 > **註**：`arm64-v8a` Split ABI 安裝後於系統內顯示 `versionCode=2006`（通用包為 `versionCode=6`），`versionName` 皆為 `3.3.0`。完整變更紀錄請見 [CHANGELOG.md](./CHANGELOG.md)。
 
 ---
 
-## 歷史版本下載（`v3.2.0` / `versionCode 5`）
+## 歷史版本下載（[`v3.2.0`](https://github.com/Tearsgirl7812/uncyclopediatw-mobileapp/releases/tag/v3.2.0) / `versionCode 5`）
 
 | 檔案 | 適用裝置 | 檔案大小 | SHA-256 校驗碼 |
 | :--- | :--- | :--- | :--- |
-| [Uncyclopedia-v3.2.0-arm64-v8a.apk](./Uncyclopedia-v3.2.0-arm64-v8a.apk) | **推薦**：主流 64 位元 Android 手機 | `21.5 MB` (`22,534,205` bytes) | `f89af9e752a9354bf2acc8c8a16879263bbad237bd73881dc652e7f7d534f5ae` |
-| [Uncyclopedia-v3.2.0-armeabi-v7a.apk](./Uncyclopedia-v3.2.0-armeabi-v7a.apk) | 舊款 32 位元 ARM Android 手機 | `19.3 MB` (`20,198,015` bytes) | `98efa7e611baf6d3857b09e93d809c6e097d4f0878b8d8c65d3dd62437e46aac` |
-| [Uncyclopedia-v3.2.0-x86_64.apk](./Uncyclopedia-v3.2.0-x86_64.apk) | Android 模擬器／`x86_64` 架構裝置 | `22.7 MB` (`23,816,398` bytes) | `3cf95b23237571d8177c631e3581c3bf8655ddb0a6a81fbaa8d176a108c0fd49` |
-| [Uncyclopedia-v3.2.0-universal.apk](./Uncyclopedia-v3.2.0-universal.apk) | 全架構通用包（不確定裝置架構時選用） | `57.7 MB` (`60,484,552` bytes) | `9a729393be06c1dd6a057ce550023509f50e40167c3787bf9361a1e1d2fbc184` |
+| [Uncyclopedia-v3.2.0-arm64-v8a.apk](https://github.com/Tearsgirl7812/uncyclopediatw-mobileapp/releases/download/v3.2.0/Uncyclopedia-v3.2.0-arm64-v8a.apk) | **推薦**：主流 64 位元 Android 手機 | `21.5 MB` (`22,534,205` bytes) | `f89af9e752a9354bf2acc8c8a16879263bbad237bd73881dc652e7f7d534f5ae` |
+| [Uncyclopedia-v3.2.0-armeabi-v7a.apk](https://github.com/Tearsgirl7812/uncyclopediatw-mobileapp/releases/download/v3.2.0/Uncyclopedia-v3.2.0-armeabi-v7a.apk) | 舊款 32 位元 ARM Android 手機 | `19.3 MB` (`20,198,015` bytes) | `98efa7e611baf6d3857b09e93d809c6e097d4f0878b8d8c65d3dd62437e46aac` |
+| [Uncyclopedia-v3.2.0-x86_64.apk](https://github.com/Tearsgirl7812/uncyclopediatw-mobileapp/releases/download/v3.2.0/Uncyclopedia-v3.2.0-x86_64.apk) | Android 模擬器／`x86_64` 架構裝置 | `22.7 MB` (`23,816,398` bytes) | `3cf95b23237571d8177c631e3581c3bf8655ddb0a6a81fbaa8d176a108c0fd49` |
+| [Uncyclopedia-v3.2.0-universal.apk](https://github.com/Tearsgirl7812/uncyclopediatw-mobileapp/releases/download/v3.2.0/Uncyclopedia-v3.2.0-universal.apk) | 全架構通用包（不確定裝置架構時選用） | `57.7 MB` (`60,484,552` bytes) | `9a729393be06c1dd6a057ce550023509f50e40167c3787bf9361a1e1d2fbc184` |
 
 > **註**：`arm64-v8a` Split ABI 安裝後於系統內顯示 `versionCode=2005`（通用包為 `versionCode=5`），`versionName` 皆為 `3.2.0`。
 
